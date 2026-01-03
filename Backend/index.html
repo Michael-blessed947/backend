@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moran Millers Ltd - Premium Maize & Millet Flour</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset and Global Styles */
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.7;
+            color: #444;
+            background-color: #fdfdfd;
+        }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; color: #3e2723; }
+        a { color: #8bc34a; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        img { max-width: 100%; height: auto; border-radius: 8px; }
+
+        /* Header */
+        header {
+            background: #ffffff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .header-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        .logo { font-size: 2em; font-weight: 700; color: #689f38; }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 30px;
+        }
+        nav a {
+            font-weight: 500;
+            padding: 8px 0;
+            transition: color 0.3s;
+        }
+        nav a:hover { color: #33691e; }
+
+        /* Hero */
+        #hero {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://t3.ftcdn.net/jpg/16/28/77/38/360_F_1628773832_DwykWJh68TiQc6TIxyXlR7crjXLaKTNd.jpg') center/cover no-repeat;
+            color: white;
+            text-align: center;
+            padding: 150px 20px;
+        }
+        #hero h1 { font-size: 3.5em; margin: 0 0 20px; }
+        #hero p { font-size: 1.4em; max-width: 800px; margin: 0 auto 40px; }
+        .btn {
+            background: #ffc107;
+            color: #333;
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-weight: bold;
+            margin: 10px;
+            display: inline-block;
+            transition: background 0.3s;
+        }
+        .btn:hover { background: #ffb300; }
+
+        /* Sections */
+        section { padding: 80px 0; }
+        section:nth-child(even) { background: #f5f5f5; }
+        .section-title { text-align: center; font-size: 2.8em; margin-bottom: 50px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .card:hover { transform: translateY(-10px); }
+
+        /* Products Table */
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin: 40px 0;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        th { background: #689f38; color: white; padding: 15px; }
+        td { padding: 15px; border-bottom: 1px solid #eee; }
+
+        /* Footer */
+        footer {
+            background: #33691e;
+            color: white;
+            text-align: center;
+            padding: 40px 0;
+        }
+        footer p { margin: 10px 0; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-inner { flex-direction: column; }
+            nav ul { flex-direction: column; text-align: center; gap: 15px; margin-top: 20px; }
+            #hero { padding: 100px 20px; }
+            #hero h1 { font-size: 2.5em; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-inner">
+            <div class="logo">Moran Millers</div>
+            <nav>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#innovation">Innovation</a></li>
+                    <li><a href="#impact">Impact</a></li>
+                    <li><a href="#invest">Invest</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <h1>Premium Maize & Millet Flour for Every Kenyan Home</h1>
+            <p>We craft nutritious, high-quality Moran flour products while empowering smallholder farmers and advancing food security across Kenya.</p>
+            <a href="#products" class="btn">Shop Wholesale</a>
+            <a href="#contact" class="btn">Partner With Us</a>
+
+            <div class="grid" style="margin-top: 60px;">
+                <div class="card">
+                    <img src="https://nation.africa/resource/image/3248418/landscape_ratio16x9/1600/900/a1a94720f68a2a735fd80f5d8a261870/zI/maize-flour.jpg" alt="Stacks of premium maize flour bags">
+                    <h3>Certified Quality</h3>
+                    <p>Grade 1 sifted maize flour with strict hygiene standards.</p>
+                </div>
+                <div class="card">
+                    <img src="https://farmerstrend.co.ke/wp-content/uploads/2023/08/maize-farming-in-kenya-farming-guide-farmers-trend.jpg" alt="Kenyan farmers harvesting maize">
+                    <h3>Community First</h3>
+                    <p>Supporting local farmers and creating jobs.</p>
+                </div>
+                <div class="card">
+                    <img src="https://www.world-grain.com/ext/resources/2024/08/14/feed_bag_hand_ALEXANDER-LUPIN---STOCK.ADOBE.COM_e.webp?height=667&t=1723636734&width=1080" alt="Animal feed from maize byproducts">
+                    <h3>Sustainable Milling</h3>
+                    <p>Repurposing byproducts into nutritious animal feeds.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">Who We Are</h2>
+            <p style="text-align: center; max-width: 900px; margin: 0 auto 40px;">Operational since 2015 in Kajiado County, we produce premium "Moran" brand maize and millet flour, plus animal feeds from byproducts.</p>
+            <img src="http://www.maizewheatmill.org/wp-content/uploads/2019/02/2-240T-maize-mill-in-Angola-.jpg" alt="Maize milling factory interior" style="display: block; margin: 40px auto; max-width: 800px;">
+            <p><strong>Mission:</strong> Deliver premium-quality flour meeting nutritional needs while supporting sustainable agriculture.</p>
+            <p><strong>Vision:</strong> Become East Africa’s leading agro-processing enterprise for innovation and inclusive growth.</p>
+        </div>
+    </section>
+
+    <section id="products">
+        <div class="container">
+            <h2 class="section-title">Products & Services</h2>
+            <p style="text-align: center; margin-bottom: 40px;">Serving households, institutions, wholesalers, and distributors.</p>
+            <table>
+                <thead>
+                    <tr><th>Product</th><th>Description</th><th>Pack Sizes</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Sifted Maize Flour (Grade 1)</td><td>Refined & consistent</td><td>0.5–50kg</td></tr>
+                    <tr><td>Whole Maize Meal (Grade 2)</td><td>Nutrient-rich</td><td>1–50kg</td></tr>
+                    <tr><td>Millet Flour</td><td>Gluten-friendly porridge base</td><td>0.5–10kg</td></tr>
+                    <tr><td>Animal Feed Byproducts</td><td>Maize bran & germ</td><td>50–90kg</td></tr>
+                </tbody>
+            </table>
+            <div style="text-align: center;">
+                <a href="#contact" class="btn">Order Now</a>
+                <a href="#contact" class="btn">Request Quote</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="innovation">
+        <div class="container">
+            <h2 class="section-title">Introducing Moran Uji Mix</h2>
+            <img src="https://cultureatz.com/wp-content/uploads/2018/05/Uji-Kenyan-fermented-porridge-top-1200x675.jpg" alt="Bowl of nutritious millet uji porridge" style="max-width: 600px; display: block; margin: 40px auto;">
+            <p style="max-width: 800px; margin: 0 auto;">A health-conscious millet porridge blend—rich in fiber, convenient, and perfect for busy families.</p>
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="#contact" class="btn">Pre-Order Now</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="impact">
+        <div class="container">
+            <h2 class="section-title">Driving Positive Change</h2>
+            <p style="text-align: center;">Aligned with SDGs for zero hunger, decent work, and responsible production. We repurpose byproducts and empower farmers through fair sourcing.</p>
+        </div>
+    </section>
+
+    <section id="invest">
+        <div class="container">
+            <h2 class="section-title">Invest in Sustainable Food Systems</h2>
+            <p>Seeking KES 20M for expansion. Projected growth: Revenue to KES 8M by 2027.</p>
+            <div style="text-align: center;">
+                <a href="#contact" class="btn">Talk to Our Team</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <p>📍 Ngong–Kiserian Road, Kajiado County<br>📞 +254 700 281 281<br>✉️ millersmoran@gmail.com</p>
+            <!-- Simple form placeholder -->
+            <form style="max-width: 600px; margin: 40px auto;">
+                <input type="text" placeholder="Name" style="width:100%; padding:15px; margin:10px 0; border-radius:8px; border:1px solid #ccc;"><br>
+                <input type="email" placeholder="Email" style="width:100%; padding:15px; margin:10px 0; border-radius:8px; border:1px solid #ccc;"><br>
+                <textarea placeholder="Message" rows="5" style="width:100%; padding:15px; margin:10px 0; border-radius:8px; border:1px solid #ccc;"></textarea><br>
+                <button type="submit" class="btn" style="width:100%;">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Moran Millers Ltd. All rights reserved.</p>
+            <p>Think Unga, Think Moran!</p>
+        </div>
+    </footer>
+
+</body>
+</html>
